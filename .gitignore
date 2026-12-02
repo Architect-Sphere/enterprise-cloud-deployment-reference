@@ -1,0 +1,52 @@
+﻿# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Ansible
+*.retry
+vault-password.txt
+
+# Docker
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Kubernetes
+kubeconfig
+kubeconfig.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test results
+TestResults/
+coverage/
